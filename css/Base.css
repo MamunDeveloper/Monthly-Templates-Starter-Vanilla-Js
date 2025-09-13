@@ -1,0 +1,201 @@
+/* Import Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap");
+
+/* Base color palette */
+:root {
+  --color-primary: #f54748;
+  --color-secondary: #fdc55e;
+  --color-accent: #4d96ff; /* A vibrant blue accent */
+  --color-background: #ffffff;
+  --color-surface: #fff4e0; /* A soft, warm surface color */
+  --color-text: #191919;
+  --color-muted: #b0b0b0;
+  --color-border: #ececec;
+
+  /* Font families */
+  --font-sans: "Inter", sans-serif;
+  --font-sofia: "Sofia Sans", serif;
+  --font-poppins: "Poppins", sans-serif;
+
+  --max-width: 1200px;
+}
+
+/* Base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-sofia);
+  margin-top: 0;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover {
+  color: var(--color-accent);
+}
+
+button {
+  font-family: var(--font-poppins);
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5em 1.2em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover {
+  background: var(--color-accent);
+}
+
+code,
+pre {
+  font-family: var(--font-poppins);
+  background: var(--color-surface);
+  color: var(--color-secondary);
+  padding: 0.2em 0.4em;
+  border-radius: 3px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--color-border);
+  margin: 2em;
+}
+
+/*  */
+/*  */
+/*  */
+
+/*===== Colors =====*/
+
+.primary-color {
+  color: var(--color-primary);
+}
+.secondary-color {
+  color: var(--color-secondary);
+}
+.text-color {
+  color: var(--color-text);
+}
+.muted {
+  color: var(--color-muted);
+}
+
+/*===== Colors =====*/
+
+/*  */
+/*  */
+/*  */
+
+/*===== Headings =====*/
+.heading {
+  color: var(--color-primary);
+}
+
+.primary-heading {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.5em;
+}
+@media (width <= 768px) {
+  .primary-heading {
+    font-size: 2.5rem;
+  }
+}
+
+.secondary-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5em;
+}
+@media (width <= 768px) {
+  .secondary-heading {
+    font-size: 2rem;
+  }
+}
+/*===== Headings =====*/
+
+/*  */
+/*  */
+/*  */
+
+/*===== Containers =====*/
+.max-width {
+  max-width: var(--max-width);
+}
+
+/*===== Containers =====*/
+
+/*  */
+/*  */
+/*  */
+
+/*===== Navbar =====*/
+
+#main-navbar .navbar-nav {
+  flex: 1;
+  justify-content: center;
+  font-family: var(--font-sans);
+}
+
+#main-navbar .navbar-logo img {
+  height: 55px;
+}
+
+#main-navbar .nav-icons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+#main-navbar .nav-icons i {
+  font-size: 1rem;
+  cursor: pointer;
+  color: var(--color-text);
+  background-color: var(--color-secondary);
+  padding: 10px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+}
+
+#main-navbar .nav-icons i:hover {
+  /* color: var(--color-secondary); */
+  background-color: var(--color-background);
+}
+
+#main-navbar .navbar-toggler {
+  border: none;
+  background-color: transparent;
+}
+
+#main-navbar .navbar-toggler:hover {
+  background-color: transparent;
+}
+
+#main-navbar .navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/*===== Navbar =====*/
